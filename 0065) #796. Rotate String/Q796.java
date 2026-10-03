@@ -15,6 +15,8 @@ class Solution796 {
             sb1.append(first);
             if(sb1.toString().equals(goal)) return true;
         }
+
+        
         return  false;
     }
 }
