@@ -1,5 +1,4 @@
-public class q2149 {
-    class Solution {
+class Solution {
     public int[] rearrangeArray(int[] nums) {
         int n = nums.length;
         ArrayList<Integer> postive = new ArrayList<>();
@@ -37,4 +36,4 @@ public class q2149 {
     }
 
 }
-}
+
