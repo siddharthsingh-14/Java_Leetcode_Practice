@@ -11,6 +11,7 @@ public class q119 {
             num = num * (rowIndex - i) / (i + 1);
         }
         return row;
+        
     }
-}
-}
+}    
+} 
